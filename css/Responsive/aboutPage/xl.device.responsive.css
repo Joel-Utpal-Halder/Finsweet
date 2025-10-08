@@ -1,0 +1,7 @@
+@media (min-width: 1200px) {
+
+    /* user section */
+    .brand-logo-from-sm {
+        display: none;
+    }
+}

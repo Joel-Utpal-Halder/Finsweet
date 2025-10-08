@@ -1,0 +1,28 @@
+/* ========== Privacy Policy Section-1 Style Start77 ========== */
+.privacy-section1 {
+    padding: 128px 0 64px 0;
+}
+
+.privacy-details {
+    opacity: 0.7;
+    padding: 0 280px;
+}
+
+/* ========== Privacy Policy Section-1 Style End ========== */
+/* ========== Privacy Policy Section-2 Style Start ========== */
+.policy-details {
+    opacity: 0.7;
+    padding: 0 200px;
+    margin-bottom: 64px;
+}
+
+.policy-link {
+    color: var(--royal-blue);
+}
+
+.policy-details2 {
+    opacity: 0.7;
+    padding-bottom: 128px;
+}
+
+/* ========== Privacy Policy Section-2 Style End ========== */

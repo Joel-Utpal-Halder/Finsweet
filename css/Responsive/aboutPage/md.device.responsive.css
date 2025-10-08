@@ -1,0 +1,96 @@
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+    /* navbar section */
+    .custom-responsive-btn {
+        background-color: var(--white);
+        color: var(--dark-blue);
+    }
+
+    .custom-nav-wrapper {
+        margin-top: 20px;
+    }
+
+    .custom-nav-item {
+        background-color: var(--yellow);
+        border-radius: 20px;
+        margin-bottom: 10px;
+        text-align: center;
+        color: var(--dark-blue);
+    }
+
+    .custom-btn-wrapper {
+        display: flex;
+        justify-content: center;
+    }
+
+    .custom-btn {
+        padding: 9px 48px;
+        margin-left: 0;
+        margin-bottom: 20px;
+    }
+
+    .custombtn2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* about us section */
+    .about-us-wrapper1 {
+        width: 100%;
+    }
+
+    .about__title {
+        font: normal 600 48px/74px var(--primary-font);
+    }
+
+    .about-details {
+        opacity: 0.7;
+        margin-bottom: 39px;
+    }
+
+    /* purpose section */
+    .purpose__title {
+        text-align: center;
+    }
+
+    .purpose__details {
+        text-align: justify;
+    }
+
+    /* benefits section */
+    .benefit-top__title {
+        font: normal 600 39px/67px var(--primary-font);
+    }
+
+    /* user section */
+    .brand-logo {
+        display: none !important;
+    }
+
+    .brand-logo-from-sm {
+        display: block;
+    }
+
+    /* team section */
+    .team-wrapper {
+        width: 100%;
+    }
+
+    .team-card {
+        inline-size: 100%;
+        max-inline-size: 325px;
+
+    }
+
+    /* footer section */
+    .footer-top-right__title {
+        color: var(--white);
+    }
+
+    .custom-responsive-btn--md {
+        margin-top: -74px;
+        margin-left: 620px;
+        background-color: var(--yellow);
+    }
+}

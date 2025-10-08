@@ -1,0 +1,111 @@
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+    /* navbar section */
+    .custom-responsive-btn {
+        background-color: var(--white);
+        color: var(--dark-blue);
+    }
+
+    .custom-nav-wrapper {
+        margin-top: 20px;
+    }
+
+    .custom-nav-item {
+        background-color: var(--yellow);
+        border-radius: 20px;
+        margin-bottom: 10px;
+        text-align: center;
+        color: var(--dark-blue);
+    }
+
+    .custom-btn-wrapper {
+        display: flex;
+        justify-content: center;
+    }
+
+    .custom-btn {
+        padding: 9px 48px;
+        margin-left: 0;
+        margin-bottom: 20px;
+    }
+
+    .custombtn2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* banner section */
+    .banner-title {
+        font: normal 600 50px/74px var(--primary-font);
+        text-align: center;
+    }
+
+    .banner-detail {
+        text-align: center;
+        padding: 0 50px;
+    }
+
+    .pricing {
+        align-items: center;
+        margin-left: 20px;
+    }
+
+    /* work section */
+    .work-left__title {
+        text-align: center;
+    }
+
+    .work-left__details {
+        text-align: center;
+    }
+
+    .work-left__touch {
+        text-align: center;
+        width: 100%;
+    }
+
+    /* project section */
+    .project-label1--modifier {
+        width: 100%;
+        text-align: center;
+    }
+
+    .project-heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* features */
+    .features-title {
+        font: normal 600 47px/64px var(--primary-font);
+    }
+
+    .card-title--modi {
+        font: normal 600 19px/36px var(--primary-font);
+    }
+
+    /* faq section */
+    .faq-heading {
+        padding: 0 0 25px;
+    }
+
+    /* form section */
+    .form-overlay {
+        width: 100%;
+    }
+
+    .banner-btn--modi {
+        align-items: center;
+
+    }
+
+    /* footer section */
+    .custom-responsive-btn--md {
+        margin-top: -74px;
+        margin-left: 620px;
+        background-color: var(--yellow);
+    }
+
+}

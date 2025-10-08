@@ -1,0 +1,80 @@
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+    /* nav section */
+    .custom-navbar-lg {
+        margin-right: 150px;
+    }
+
+    .custom-btn {
+        padding: 8px 32px;
+        margin-left: -43px;
+    }
+
+    /* about us section */
+    .about__title {
+        font: normal 600 48px/60px var(--primary-font);
+    }
+
+    /* purpose section */
+    .purpose__title {
+        font: normal 600 34px/56px var(--primary-font);
+    }
+
+    .purpose__details {
+        text-align: start;
+        text-align: justify;
+    }
+
+    /* mission section */
+    .mission__details,
+    .vision__details {
+        text-align: justify;
+    }
+
+    /* benefit section */
+    .benefit-top__title {
+        margin-bottom: 30px;
+        font: normal 600 45px/67px var(--primary-font);
+    }
+
+    .card-title {
+        font: normal 500 22px/36px var(--primary-font);
+    }
+
+    .card-text {
+        text-align: justify;
+    }
+
+    /* user section */
+    .brand-logo-from-sm {
+        display: none;
+    }
+
+    /* team section */
+    .team-card {
+        max-width: none;
+        padding: 50px 0px;
+        margin-right: 0px;
+    }
+
+    .col-lg-5 {
+        flex: 0 0 auto;
+        width: 49%;
+    }
+
+    /* footer section */
+    .footer-top-right__title {
+        font: normal 600 44px/64px var(--primary-font);
+        color: var(--white);
+    }
+
+    .footer-yellow-part {
+        position: absolute;
+        max-width: calc(100% - 57%);
+        max-height: 95px;
+    }
+
+    .custom-nav-item {
+        margin: 0 8px;
+    }
+}

@@ -1,0 +1,90 @@
+@media (min-width: 576px) and (max-width: 767.98px) {
+
+    /* navbar section */
+    .custom-responsive-btn {
+        background-color: var(--white);
+        color: var(--dark-blue);
+    }
+
+    .custom-nav-wrapper {
+        margin-top: 20px;
+    }
+
+    .custom-nav-item {
+        background-color: var(--yellow);
+        border-radius: 20px;
+        margin-bottom: 10px;
+        text-align: center;
+        color: var(--dark-blue);
+    }
+
+    .custom-btn-wrapper {
+        display: flex;
+        justify-content: center;
+    }
+
+    .custom-btn {
+        padding: 9px 48px;
+        margin-left: 0;
+        margin-bottom: 20px;
+    }
+
+    .custombtn2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* about us section */
+    .about-us-section {
+        padding: 90px 0 64px;
+    }
+
+    .about__title {
+        font: normal 600 48px/68px var(--primary-font);
+    }
+
+    .about-details {
+        text-align: justify;
+    }
+
+    /* purpose section */
+    .purpose__title {
+        text-align: center;
+    }
+
+    .purpose__details {
+        text-align: justify;
+    }
+
+    /* benefits section */
+    .benefits-card-img {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-body {
+        text-align: center;
+    }
+
+
+    /* user section */
+    .brand-logo {
+        display: none !important;
+    }
+
+    /* team section */
+    .team-card {
+        inline-size: 100%;
+        max-inline-size: 45%;
+        margin-bottom: 15px;
+    }
+
+    /* footer section */
+    .custom-responsive-btn--sm {
+        margin-top: -74px;
+        margin-left: 430px;
+        background-color: var(--yellow);
+    }
+}

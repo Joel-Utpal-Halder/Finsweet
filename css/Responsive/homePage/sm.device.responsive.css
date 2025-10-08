@@ -1,0 +1,75 @@
+@media (min-width: 576px) and (max-width: 767.98px) {
+
+    /* navbar section */
+    .custom-responsive-btn {
+        background-color: var(--white);
+        color: var(--dark-blue);
+    }
+
+    .custom-nav-wrapper {
+        margin-top: 20px;
+    }
+
+    .custom-nav-item {
+        background-color: var(--yellow);
+        border-radius: 20px;
+        margin-bottom: 10px;
+        text-align: center;
+        color: var(--dark-blue);
+    }
+
+    .custom-btn-wrapper {
+        display: flex;
+        justify-content: center;
+    }
+
+    .custom-btn {
+        padding: 9px 48px;
+        margin-left: 0;
+        margin-bottom: 20px;
+    }
+
+    .custombtn2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* banner section */
+    .banner-title {
+        font: normal 600 40px/55px var(--primary-font);
+    }
+
+    /* project section */
+    .project-title-sm {
+        font: normal 600 35px/64px var(--primary-font);
+    }
+
+    .project-label1--sm {
+        font: normal 500 14px/32px var(--primary-font);
+        text-align: right;
+    }
+
+    /* features section */
+    .features-title {
+        font: normal 600 40px/50px var(--primary-font);
+    }
+
+    /* review section */
+    .review-title--sm {
+        font: normal 500 26px/35px var(--primary-font);
+    }
+
+    /* faq section */
+    .faq-heading__title {
+        font: normal 600 35px/56px var(--primary-font);
+    }
+
+    /* footer section */
+    .custom-responsive-btn--sm {
+        margin-top: -74px;
+        margin-left: 430px;
+        background-color: var(--yellow);
+    }
+
+}

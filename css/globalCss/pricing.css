@@ -1,0 +1,123 @@
+/* ========== Pricing Plan Section Start ========== */
+.pricing-section {
+    padding-top: 128px;
+}
+
+.pricing-heading {
+    text-align: center;
+}
+
+.heading-details {
+    opacity: 0.7;
+    padding: 0 280px;
+    padding-top: 16px;
+    padding-bottom: 64px;
+}
+
+.pricing-box {
+    background-color: var(--gray);
+    border-radius: 12px;
+    max-width: 368px;
+}
+
+.box-individual {
+    height: 490px;
+    margin-bottom: 30px;
+}
+
+.pricing-box2 {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    z-index: 0;
+}
+
+.pricing-box2::after {
+    position: absolute;
+    content: "";
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1C1E53;
+    border-radius: 12px;
+    z-index: 1;
+}
+
+.box-individual2 {
+    position: absolute;
+    z-index: 2;
+}
+
+.overlay {
+    position: absolute;
+    width: 300%;
+    height: 200%;
+    top: 98%;
+    left: 105%;
+    border-radius: 50%;
+    background-color: #9395dd;
+    opacity: 0.1;
+    z-index: 2;
+}
+
+
+.pricing-box2:hover.pricing-box2::after {
+    top: 0;
+    left: 0;
+}
+
+.pricing-box2:hover .overlay {
+    top: -98%;
+    left: -105%;
+}
+
+.pricing-box2:hover .box-individual2 {
+    color: var(--white);
+}
+
+.number-items {
+    display: flex;
+    align-items: center;
+}
+
+.design {
+    color: var(--royal-blue);
+}
+
+.box-details {
+    opacity: 0.7;
+}
+
+.plan-details {
+    padding-bottom: 47px;
+}
+
+.play-icon {
+    color: #97DAAD;
+    margin-right: 12px;
+}
+
+.pricing-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 16px 56px;
+    background-color: var(--dark-blue);
+    color: var(--gray);
+    border: 1px solid var(--yellow);
+    border-radius: 41px;
+    font-family: var(--secondary-font);
+    transition: all linear 0.2s;
+
+    &:hover {
+        background-color: var(--yellow);
+        color: var(--dark-blue);
+        border: 1px solid var(--dark-blue);
+    }
+}
+
+.pricing-btn--modi {
+    position: relative;
+}
+
+/* ========== Pricing Plan Section End ========== */

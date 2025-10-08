@@ -1,0 +1,83 @@
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+    /* nav section */
+    .custom-nav-item {
+        margin-right: 10px;
+    }
+
+    /* banner section */
+    .banner-section {
+        padding: 70px 0 85px;
+    }
+
+    .banner-title {
+        font: normal 600 49px/65px var(--primary-font);
+    }
+
+    .banner-btn {
+        padding: 16px 28px;
+    }
+
+    /* work section */
+    .work-section {
+        padding: 95px 0 90px;
+    }
+
+    .heading2 {
+        font: normal 600 43px/64px var(--primary-font);
+    }
+
+    /* features section */
+    .features-title {
+        font: normal 600 39px/64px var(--primary-font);
+    }
+
+    .card-title--modi {
+        font: normal 600 19px/36px var(--primary-font);
+    }
+
+    .features-box {
+        padding: 45px 0;
+    }
+
+    /* faq section */
+    .faq-section {
+        padding: 40px 0;
+    }
+
+    .faq-heading__title {
+        font: normal 600 30px/50px var(--primary-font);
+    }
+
+    /* form section */
+    .form-overlay {
+        width: 469px;
+    }
+
+    .form-img {
+        height: 720px;
+    }
+
+    .form-details {
+        left: 3%;
+        font: normal 400 15px/28px var(--primary-font);
+    }
+
+    .banner-btn--modi {
+        width: 329px;
+    }
+
+    .work-left__touch--modi {
+        width: 341px;
+    }
+
+    /* article section */
+    .article-section {
+        padding: 50px 0;
+    }
+
+    .article-item {
+        width: 320px;
+    }
+
+}

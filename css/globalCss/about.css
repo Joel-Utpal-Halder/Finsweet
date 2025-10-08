@@ -1,0 +1,149 @@
+/* ========== Aboubt Us Style Start ========== */
+.about-us-section {
+    padding: 128px 0 64px;
+}
+
+.custom-img {
+    box-shadow: 0px 0px 2px 2px var(--royal-blue);
+}
+
+.about-details {
+    opacity: 0.7;
+}
+
+/* ========== Aboubt Us Style End ========== */
+/* ========== Purpose Style Start ========== */
+.purpose-section {
+    padding: 64px 0;
+    background-color: var(--gray);
+}
+
+.purpose__details {
+    opacity: 0.7;
+    padding-bottom: 50px;
+}
+
+/* ========== Purpose Style End ========== */
+/* ========== Process Style Style ========== */
+.process-section {
+    padding: 64px 0;
+    background-color: var(--white);
+}
+
+.process-heading {
+    padding-bottom: 48px;
+    text-align: center;
+}
+
+.process-circle-area {
+    width: 300px;
+}
+
+.process-circle {
+    width: 24px;
+    height: 24px;
+    background-color: var(--royal-blue);
+    border-radius: 50%;
+}
+
+.process-dot {
+    color: var(--royal-blue);
+}
+
+.process-details {
+    opacity: 0.7;
+}
+
+/* ========== Process Style End ========== */
+/* ========== Mission Style Start ========== */
+.mission-section {
+    padding: 64px 0;
+    background-color: var(--accent);
+}
+
+.mission-bottom {
+    margin-top: 96px;
+}
+
+/* ========== Mission Style End ========== */
+/* ========== Benefits Style Start ========== */
+.benefits-section {
+    padding: 128px 0 0 0;
+    background-color: var(--white);
+}
+
+.benefits-card {
+    background-color: var(--gray);
+}
+
+/* ========== Benefits Style End ========== */
+/* ========== Users Style Start ========== */
+.users-section {
+    padding: 64px 0;
+    background-color: var(--white);
+}
+
+.user-title {
+    opacity: 0.7;
+}
+
+/* ========== Users Style End ========== */
+/* ========== Team Style Start ========== */
+.team-section {
+    padding: 100px 0;
+    background-color: var(--accent);
+}
+
+.team-card {
+    inline-size: 100%;
+    max-inline-size: 260px;
+    /* aspect-ratio: 3 / 4; */
+    background-color: var(--white);
+    padding: 50px 30px;
+    margin-right: 20px;
+}
+
+.team-pic {
+    position: relative;
+}
+
+.team-img {
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.pic-overlay {
+    position: absolute;
+    top: 0;
+    inline-size: 100%;
+    block-size: 88%;
+    border-radius: 50%;
+    background: linear-gradient(0deg, rgb(82, 57, 250, 100%), rgb(255, 255, 255, 0));
+    transform: scale(0);
+    transition: all linear .3s;
+    cursor: pointer;
+}
+
+.team-pic:hover .pic-overlay {
+    transform: scale(1);
+}
+
+.team-icons {
+    display: flex;
+    justify-content: center;
+}
+
+.team-designation {
+    opacity: 0.7;
+}
+
+/* ========== Team Style End ========== */
+/* ========== Footer Style Start ========== */
+
+.footer-top-right__title {
+    color: var(--white);
+}
+
+/* ========== Footer Style End ========== */

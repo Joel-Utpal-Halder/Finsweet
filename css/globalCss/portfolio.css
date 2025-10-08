@@ -1,0 +1,90 @@
+/* ========== Portfolio Style Start ========== */
+.portfolio-section {
+    padding: 96px 0;
+    background-color: var(--gray);
+}
+
+.heading-details--modi {
+    padding: 0 200px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.soical-icon--modi {
+    color: var(--dark-blue);
+    padding: 0;
+    font-size: 20px;
+}
+
+.soical-icon--modi:hover {
+    color: var(--royal-blue);
+}
+
+/* ========== Portfolio Style End ========== */
+/* ========== Project Style Start ========== */
+.project-menu-item {
+    cursor: pointer;
+}
+
+.project-menu-item:hover {
+    color: var(--royal-blue);
+}
+
+.project-bottom {
+    padding: 48px 0 64px 0;
+}
+
+.projects {
+    margin-bottom: 64px;
+}
+
+.project-background1 {
+    position: relative;
+    max-width: 623px;
+    height: 380px;
+    background-image: linear-gradient(150deg, #F4EDE1, #98B1C6);
+}
+
+.project-background2 {
+    background-image: linear-gradient(150deg, #FFD3AF, #4F56FF) !important;
+}
+
+.project-background3 {
+    background-image: linear-gradient(150deg, #EEBCA7, #C8C8C8) !important;
+}
+
+.project-background4 {
+    background-image: linear-gradient(150deg, #C2E7F2, #98A4FF) !important;
+}
+
+.project-background5 {
+    background-image: linear-gradient(150deg, #C5BCFF, #9BF6D5) !important;
+}
+
+.project-background6 {
+    background-image: linear-gradient(150deg, #D2D6FD, #D6ACEA) !important;
+}
+
+.project-img {
+    position: absolute;
+    padding: 45px 25px 0px 25px;
+}
+
+/* ========== Project Style End ========== */
+/* ========== Commitment Style Start ========== */
+.portfolio-section--modi {
+    padding: 0 0 96px 0;
+    background-color: var(--white);
+}
+
+.commitment-heading {
+    padding: 0 200px;
+}
+
+.heading-details--modi2 {
+    padding: 0 250px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* ========== Commitment Style End ========== */

@@ -1,0 +1,133 @@
+/* css Variables */
+:root {
+    /* color */
+    --white: #ffffff;
+    --royal-blue: #2405F2;
+    --dark-blue: #282938;
+    --gray: #F4F6FC;
+    --yellow: #FCD980;
+    --tint-blue: #1C1E53;
+    --accent: #EEF4FA;
+    /* font family */
+    --primary-font: "Poppins", sans-serif;
+    --secondary-font: "Manrope", sans-serif;
+}
+
+/* common css */
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+img {
+    vertical-align: middle;
+}
+
+ul,
+ol,
+li {
+    list-style: none;
+}
+
+a,
+span {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* common tag and class */
+body {
+    color: var(--dark-blue);
+}
+
+.heading1 {
+    font: normal 600 54px/74px var(--primary-font);
+}
+
+.heading2 {
+    font: normal 600 48px/64px var(--primary-font);
+}
+
+.heading3 {
+    font: normal 600 38px/56px var(--primary-font);
+}
+
+.heading4 {
+    font: normal 500 36px/56px var(--primary-font);
+}
+
+.heading5 {
+    font: normal 500 32px/48px var(--primary-font);
+}
+
+.heading6 {
+    font: normal 500 24px/36px var(--primary-font);
+}
+
+.label1 {
+    font: normal 500 18px/32px var(--primary-font);
+}
+
+.label2 {
+    font: normal 500 16px/28px var(--primary-font);
+}
+
+.custom-body {
+    font: normal 400 16px/28px var(--primary-font);
+}
+
+/* ========== Global Style End ========== */
+
+@media (max-width: 575.98px) {
+
+    /* navbar section */
+    .custom-responsive-btn {
+        background-color: var(--white);
+        color: var(--dark-blue);
+    }
+
+    .custom-nav-wrapper {
+        margin-top: 20px;
+    }
+
+    .custom-nav-item {
+        background-color: var(--yellow);
+        border-radius: 20px;
+        margin-bottom: 10px;
+        text-align: center;
+        color: var(--dark-blue);
+    }
+
+    .custom-btn-wrapper {
+        display: flex;
+        justify-content: center;
+    }
+
+    .custom-btn {
+        padding: 9px 48px;
+        margin-left: 0;
+        margin-bottom: 20px;
+    }
+
+    .custombtn2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* banner section */
+
+
+
+
+
+
+    /* footer section */
+    .custom-responsive-btn--sm {
+        margin-top: -74px;
+        margin-left: 263px;
+        background-color: var(--yellow);
+    }
+}
