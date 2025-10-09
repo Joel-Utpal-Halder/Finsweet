@@ -80,4 +80,8 @@
         width: 320px;
     }
 
+    /* footer section */
+    .footer-top-right__title {
+        color: var(--white);
+    }
 }

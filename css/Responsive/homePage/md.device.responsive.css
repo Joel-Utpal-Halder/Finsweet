@@ -102,6 +102,10 @@
     }
 
     /* footer section */
+    .footer-top-right__title {
+        color: var(--white);
+    }
+
     .custom-responsive-btn--md {
         margin-top: -74px;
         margin-left: 620px;
